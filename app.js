@@ -122,6 +122,7 @@ document.querySelectorAll('[data-restaurant]').forEach(button => {
     document.querySelector('#restaurant-address').textContent = restaurant.address;
     document.querySelector('#answer-title').innerHTML = 'Тогда <em>увидимся!</em>';
     document.querySelector('#answer-intro').textContent = 'Уже жду нашей встречи ♡';
+    document.querySelector('#answer-intro').hidden = false;
     choices.hidden = true;
     reservation.hidden = false;
     changeRestaurant.hidden = false;
@@ -132,7 +133,8 @@ document.querySelectorAll('[data-restaurant]').forEach(button => {
 
 changeRestaurant.addEventListener('click', () => {
   document.querySelector('#answer-title').innerHTML = 'Выбирай, <em>где встретимся</em>';
-  document.querySelector('#answer-intro').textContent = 'Два места. Один прекрасный вечер с тобой ♡';
+  document.querySelector('#answer-intro').textContent = '';
+  document.querySelector('#answer-intro').hidden = true;
   choices.hidden = false;
   reservation.hidden = true;
   changeRestaurant.hidden = true;

@@ -7,16 +7,16 @@
   <meta name="description" content="Для тебя есть одно маленькое приглашение 💌">
   <title>У меня к тебе один вопрос 💌</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E💌%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
   <div class="background" aria-hidden="true"><span>♡</span><span>✧</span><span>♡</span><span>✧</span></div>
   <main>
     <div class="topline"><span class="tiny-heart">♥</span> кое-что особенное для тебя <span class="tiny-heart">♥</span></div>
     <article class="invitation" aria-label="Приглашение на свидание">
-      <div class="paper-corner corner-left" aria-hidden="true">✳</div>
-      <div class="paper-corner corner-right" aria-hidden="true">✳</div>
+      <div class="paper-corner corner-left" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20M5 5l14 14M5 19L19 5"/></svg></div>
+      <div class="paper-corner corner-right" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M12 2v20M2 12h20M5 5l14 14M5 19L19 5"/></svg></div>
       <div class="illustration" aria-hidden="true">
         <svg class="heart-art" viewBox="0 0 260 185" fill="none">
           <ellipse cx="131" cy="165" rx="64" ry="7" fill="#722639" opacity=".06"/>
@@ -31,7 +31,6 @@
       <section id="question" class="question">
         <p class="eyebrow">У МЕНЯ К ТЕБЕ ОДИН ВОПРОС</p>
         <h1>Ты пойдёшь со мной<br><em>на свидание?</em></h1>
-        <p class="subtitle">Ты, я и вечер, который захочется запомнить.</p>
         <div class="actions">
           <button id="yes" class="button yes" type="button">Да <span aria-hidden="true">♡</span></button>
           <span class="no-slot"><button id="no" class="button no" type="button">Нет</button></span>
@@ -41,21 +40,21 @@
       <section id="answer" class="answer" hidden aria-live="polite" aria-atomic="true" tabindex="-1">
         <p class="eyebrow">ЗНАЧИТ, ЭТО СВИДАНИЕ</p>
         <h2 id="answer-title">Выбирай, <em>где встретимся</em></h2>
-        <p class="answer-intro" id="answer-intro">Два места. Один прекрасный вечер с тобой ♡</p>
+        <p class="answer-intro" id="answer-intro" hidden></p>
         <div id="restaurant-choices" class="restaurant-choices" aria-label="Выбор ресторана">
           <button type="button" class="restaurant-choice" data-restaurant="iskra">
             <span class="choice-icon" aria-hidden="true">✧</span>
             <span class="choice-name">Искра</span>
             <span class="choice-time">21:30</span>
             <span class="choice-address">Молодогвардейская<br>улица, 209</span>
-            <span class="choice-action">Хочу сюда <span aria-hidden="true">↗</span></span>
+            <span class="choice-action">Хочу сюда <svg aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12l8-8M4 4h8v8"/></svg></span>
           </button>
           <button type="button" class="restaurant-choice" data-restaurant="nebo">
             <span class="choice-icon" aria-hidden="true">☾</span>
             <span class="choice-name">Небо</span>
             <span class="choice-time">20:00</span>
             <span class="choice-address">Самарская<br>улица, 110</span>
-            <span class="choice-action">Хочу сюда <span aria-hidden="true">↗</span></span>
+            <span class="choice-action">Хочу сюда <svg aria-hidden="true" viewBox="0 0 16 16" fill="none"><path d="M4 12l8-8M4 4h8v8"/></svg></span>
           </button>
         </div>
         <div id="reservation" class="reservation" hidden>
