@@ -7,8 +7,9 @@
   <meta name="description" content="Для тебя есть одно маленькое приглашение 💌">
   <title>У меня к тебе один вопрос 💌</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E💌%3C/text%3E%3C/svg%3E">
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="app.js?v=3" defer></script>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="responses.js?v=4" defer></script>
+  <script src="app.js?v=4" defer></script>
 </head>
 <body>
   <div class="background" aria-hidden="true"><span>♡</span><span>✧</span><span>♡</span><span>✧</span></div>
@@ -23,7 +24,6 @@
           <path d="M132 151C118 140 57 103 57 65C57 21 110 15 131 48C154 12 208 24 208 65C208 102 148 141 132 151Z" fill="#d42b56"/>
           <path d="M132 151C157 125 180 92 179 60C179 43 174 31 162 27C188 21 208 39 208 65C208 102 148 141 132 151Z" fill="#b91c45" opacity=".5"/>
           <path d="M77 66C78 45 94 38 106 44" stroke="#ffb1c1" stroke-width="8" stroke-linecap="round"/>
-          <path d="M37 123L222 54M202 48L223 53L210 71M37 123L30 108M37 123L21 119M45 120L38 105M45 120L29 116" stroke="#722639" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
           <path d="M42 44V30M35 37H49M221 120V106M214 113H228M193 17V9M189 13H197" stroke="#c38954" stroke-width="2" stroke-linecap="round"/>
           <circle cx="28" cy="76" r="2.5" fill="#c38954"/><circle cx="229" cy="84" r="2" fill="#c38954"/>
         </svg>
@@ -66,6 +66,8 @@
         </div>
         <button id="change-restaurant" class="change-restaurant" type="button" hidden>Выбрать другое место</button>
         <p class="closing" id="closing" hidden>Этот вечер будет нашим.</p>
+        <p id="response-status" class="response-status" aria-live="polite"></p>
+        <button id="retry-response" class="change-restaurant" type="button" hidden>Отправить ещё раз</button>
       </section>
     </article>
   </main>

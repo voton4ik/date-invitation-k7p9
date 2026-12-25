@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#fce9ed">
+  <title>Ответ на приглашение</title>
+  <link rel="stylesheet" href="style.css?v=4">
+  <script src="results.js?v=4" defer></script>
+</head>
+<body class="results-page">
+  <main>
+    <article class="invitation results-card">
+      <p class="eyebrow">ТВОЁ ПРИГЛАШЕНИЕ</p>
+      <h1>Что она <em>выбрала?</em></h1>
+      <p id="results-status" class="results-status" role="status">Загружаю ответ…</p>
+      <div id="saved-choice" class="reservation" hidden>
+        <span class="restaurant-label">ВЫБРАН РЕСТОРАН</span>
+        <p id="saved-name" class="restaurant"></p>
+        <p id="saved-time" class="time"></p>
+        <div class="reservation-rule"></div>
+        <p id="saved-address" class="address"></p>
+        <p id="saved-at" class="saved-at"></p>
+      </div>
+      <button id="refresh-results" class="button yes" type="button">Обновить</button>
+      <section id="history-section" class="history-section" hidden>
+        <h2>История ответов</h2>
+        <ol id="response-history" class="response-history"></ol>
+      </section>
+      <p class="results-note">Страница обновляется сама каждые 15 секунд.<br>Время сохранения показано по часам этого устройства.</p>
+      <a href="./?preview=1" class="preview-link" target="_blank" rel="noopener noreferrer">Проверить открытку без записи ответа ↗</a>
+      <p class="private-note">Личная страница. Её ссылку оставь у себя.</p>
+    </article>
+  </main>
+</body>
+</html>

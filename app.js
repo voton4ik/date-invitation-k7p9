@@ -100,6 +100,7 @@ yes.addEventListener('click', () => {
   document.querySelector('#dog').setAttribute('aria-label', 'Твоя собачка радуется и подпрыгивает');
   document.title = 'Значит, это свидание ♡';
   answer.focus({preventScroll: true});
+  window.invitationResponses.record('accepted');
   celebrate();
 });
 
@@ -127,6 +128,7 @@ document.querySelectorAll('[data-restaurant]').forEach(button => {
     reservation.hidden = false;
     changeRestaurant.hidden = false;
     document.querySelector('#closing').hidden = false;
+    window.invitationResponses.record('selected', button.dataset.restaurant);
     answer.focus({preventScroll: true});
   });
 });
