@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fce9ed">
+  <meta name="description" content="Для тебя есть одно маленькое приглашение 💌">
+  <title>У меня к тебе один вопрос 💌</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='.9em' font-size='56'%3E💌%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="background" aria-hidden="true"><span>♡</span><span>✧</span><span>♡</span><span>✧</span></div>
+  <main>
+    <div class="topline"><span class="tiny-heart">♥</span> кое-что особенное для тебя <span class="tiny-heart">♥</span></div>
+    <article class="invitation" aria-label="Приглашение на свидание">
+      <div class="paper-corner corner-left" aria-hidden="true">✳</div>
+      <div class="paper-corner corner-right" aria-hidden="true">✳</div>
+      <div class="illustration" aria-hidden="true">
+        <svg class="heart-art" viewBox="0 0 260 185" fill="none">
+          <ellipse cx="131" cy="165" rx="64" ry="7" fill="#722639" opacity=".06"/>
+          <path d="M132 151C118 140 57 103 57 65C57 21 110 15 131 48C154 12 208 24 208 65C208 102 148 141 132 151Z" fill="#d42b56"/>
+          <path d="M132 151C157 125 180 92 179 60C179 43 174 31 162 27C188 21 208 39 208 65C208 102 148 141 132 151Z" fill="#b91c45" opacity=".5"/>
+          <path d="M77 66C78 45 94 38 106 44" stroke="#ffb1c1" stroke-width="8" stroke-linecap="round"/>
+          <path d="M37 123L222 54M202 48L223 53L210 71M37 123L30 108M37 123L21 119M45 120L38 105M45 120L29 116" stroke="#722639" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M42 44V30M35 37H49M221 120V106M214 113H228M193 17V9M189 13H197" stroke="#c38954" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="28" cy="76" r="2.5" fill="#c38954"/><circle cx="229" cy="84" r="2" fill="#c38954"/>
+        </svg>
+      </div>
+      <section id="question" class="question">
+        <p class="eyebrow">У МЕНЯ К ТЕБЕ ОДИН ВОПРОС</p>
+        <h1>Ты пойдёшь со мной<br><em>на свидание?</em></h1>
+        <p class="subtitle">Ты, я и вечер, который захочется запомнить.</p>
+        <div class="actions">
+          <button id="yes" class="button yes" type="button">Да <span aria-hidden="true">♡</span></button>
+          <span class="no-slot"><button id="no" class="button no" type="button">Нет</button></span>
+        </div>
+        <p class="hint" id="hint" aria-live="polite">У меня хорошее предчувствие ♡</p>
+      </section>
+      <section id="answer" class="answer" hidden aria-live="polite" aria-atomic="true" tabindex="-1">
+        <p class="eyebrow">ЗНАЧИТ, ЭТО СВИДАНИЕ</p>
+        <h2 id="answer-title">Выбирай, <em>где встретимся</em></h2>
+        <p class="answer-intro" id="answer-intro">Два места. Один прекрасный вечер с тобой ♡</p>
+        <div id="restaurant-choices" class="restaurant-choices" aria-label="Выбор ресторана">
+          <button type="button" class="restaurant-choice" data-restaurant="iskra">
+            <span class="choice-icon" aria-hidden="true">✧</span>
+            <span class="choice-name">Искра</span>
+            <span class="choice-time">21:30</span>
+            <span class="choice-address">Молодогвардейская<br>улица, 209</span>
+            <span class="choice-action">Хочу сюда <span aria-hidden="true">↗</span></span>
+          </button>
+          <button type="button" class="restaurant-choice" data-restaurant="nebo">
+            <span class="choice-icon" aria-hidden="true">☾</span>
+            <span class="choice-name">Небо</span>
+            <span class="choice-time">20:00</span>
+            <span class="choice-address">Самарская<br>улица, 110</span>
+            <span class="choice-action">Хочу сюда <span aria-hidden="true">↗</span></span>
+          </button>
+        </div>
+        <div id="reservation" class="reservation" hidden>
+          <span class="restaurant-label">РЕСТОРАН</span>
+          <p class="restaurant"><span id="restaurant-name">«Искра»</span> <span aria-hidden="true">✧</span></p>
+          <p id="restaurant-time" class="time">21:30</p>
+          <div class="reservation-rule"></div>
+          <p id="restaurant-address" class="address">Молодогвардейская улица, 209</p>
+        </div>
+        <button id="change-restaurant" class="change-restaurant" type="button" hidden>Выбрать другое место</button>
+        <p class="closing" id="closing" hidden>Этот вечер будет нашим.</p>
+      </section>
+    </article>
+  </main>
+  <div id="garden" class="garden" aria-hidden="true"></div>
+  <div class="dog-lane">
+    <div id="dog" class="dog-track" role="img" aria-label="Твоя собачка бегает по странице">
+      <div class="dog-direction"><div class="dog-sprite"></div></div>
+      <span class="dog-love" aria-hidden="true">♡</span>
+    </div>
+  </div>
+  <p class="dedication">для моей злючки</p>
+  <div id="confetti" class="confetti" aria-hidden="true"></div>
+  <noscript><p class="noscript">Включи JavaScript в браузере, чтобы ответить на приглашение.</p></noscript>
+</body>
+</html>
